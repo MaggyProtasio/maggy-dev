@@ -1,3 +1,5 @@
+document.getElementById('copyright-year').textContent = new Date().getFullYear();
+
 //Custom circular mouse pointer
 $(document).ready(function() {
     var cursor = $('#circular-cursor');
